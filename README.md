@@ -6,7 +6,9 @@ A fast, zero-dependency Python **VAPT / Reconnaissance** tool that scans common 
 
 ## Demo Output
 
-![Port Scanner Terminal Output](demo_output.png)
+![Port Scanner Terminal Output](demo_output1.png)
+![Port Scanner Terminal Output](demo_output2.png)
+
 
 ---
 
